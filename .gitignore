@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Данные — в git не заливаем вообще
+data/
+*.csv
+*.tsv
+*.xlsx
+
+# Файлы-тренажёры (личное)
+*_задачи*.txt
+*_собес*.txt
+
+# Tableau
+*.twb
+*.twbx
+*.hyper
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
