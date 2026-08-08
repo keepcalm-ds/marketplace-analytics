@@ -1,11 +1,3 @@
--- ============================================================
---  BI_маркетплейс — загрузка сырых данных в PostgreSQL
---  Запуск (одной командой в Терминале):
---    /Library/PostgreSQL/18/bin/psql -h localhost -p 5432 -U postgres -d postgres \
---      -f "/Users/aleksandrblaginin/Documents/Личное/BI_маркетплейс/sql/01_load_raw.sql"
---  psql спросит пароль пользователя postgres (тот, что задавал при установке).
--- ============================================================
-
 SET client_encoding TO 'UTF8';
 
 DROP TABLE IF EXISTS fact_orders;
